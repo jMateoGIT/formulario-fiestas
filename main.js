@@ -3,8 +3,8 @@
 
   const $ = (sel) => document.querySelector(sel);
 
-  const PETICION_ENDPOINT = "https://defaulte75a677e41004431b89ee574d8d990.10.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/2035cd8f81154fcc9743ba4b231a1a3f/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=hnisqrnQWFowIURJQ_tSUxRSrVDvWZbjqCF9jR9XHbA";
-  const VALIDACION_ENDPOINT = "https://defaulte75a677e41004431b89ee574d8d990.10.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/ed2a2c35aabe4e49924cea99b944b27c/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=mk7U39gRRcKGJ97_Y6yJPT-QDWaz4UIecrtF28U1pEI";
+  const PETICION_ENDPOINT = "https://3bc87869448de3f3a03874e3248ce1.5a.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/10/workflows/901d704fb6484bec86b7131f7d2d9edd/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=Vc-hXVhX1xd1LlB9qlvuOMLl8Vg84i5hJWpmKBU-D5Q";
+  const VALIDACION_ENDPOINT = "https://3bc87869448de3f3a03874e3248ce1.5a.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/09/workflows/150d0b206030438093f821baa98122dd/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=FqLJfLHaCBOulkUPP2dZul-fZ1KF2kNfG3suaG2MNls";
 
   const URL_CONSULTA = "consulta.html";
 

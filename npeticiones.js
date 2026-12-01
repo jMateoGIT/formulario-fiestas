@@ -32,9 +32,9 @@ btn.addEventListener("click", () => {
   const resultadosBox = document.getElementById("resultadosBox");
   const tablaCont = document.getElementById("tablaPeticiones");
 
-  const NPETICIONES_ENDPOINT = "https://defaulte75a677e41004431b89ee574d8d990.10.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/5dbbacbc7cb948debbf8952366f637ad/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=f3wF-ipqfNKZ3DRoQwi1UKHr55--i3lF-FYyZZZCQwQ";
+  const NPETICIONES_ENDPOINT = "https://3bc87869448de3f3a03874e3248ce1.5a.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/03/workflows/e601a4dab568481d8a66d0647c33ed60/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=W1J3pAxsWfY2lasa-X-7d72ehF-uVj9jLKYDtSbb25M";
 
-  const VALIDACION_ENDPOINT = "https://defaulte75a677e41004431b89ee574d8d990.10.environment.api.powerplatform.com:443/powerautomate/automations/direct/workflows/ed2a2c35aabe4e49924cea99b944b27c/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=mk7U39gRRcKGJ97_Y6yJPT-QDWaz4UIecrtF28U1pEI";
+  const VALIDACION_ENDPOINT = "https://3bc87869448de3f3a03874e3248ce1.5a.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/09/workflows/150d0b206030438093f821baa98122dd/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=FqLJfLHaCBOulkUPP2dZul-fZ1KF2kNfG3suaG2MNls";
 
   // Reset visual
   msg.textContent = "";
