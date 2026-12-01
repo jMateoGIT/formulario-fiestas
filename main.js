@@ -80,7 +80,7 @@
       allowInput: true,
       conjunction: ", ",
       minDate: new Date().fp_incr(7),
-      maxDate: "2026-12-31",
+      maxDate: "2027-12-31",
 
       onReady: (sel, str, instance) => {
         // ✅ evitar autocomplete raro en el input visible

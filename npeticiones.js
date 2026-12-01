@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     locale: flatpickr.l10ns.es,
     allowInput: true,
     minDate: "2026-01-01",
-    maxDate: "2026-12-31"
+    maxDate: "2027-12-31"
   });
 });
 
