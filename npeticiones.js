@@ -130,7 +130,6 @@ btn.addEventListener("click", () => {
 // ---------- Tabla ----------
 function renderizarTabla(peticiones) {
   const contenedor = document.getElementById("tablaPeticiones");
-  const numEmpleado = document.getElementById("numEmpleado").value.trim();
 
   contenedor.innerHTML = `
     <table class="tabla-npeticiones">
@@ -144,9 +143,10 @@ function renderizarTabla(peticiones) {
       <tbody>
         ${peticiones.map(p => {
 
-          const numJDE = (p.numeroJDE ?? "").toString().trim();
           const nominaMostrar = (p.numeroNomina ?? "").toString().trim();
-          const isSelf = numJDE === numEmpleado;
+          // El flujo (HTTP_PeticionesFP) marca en el servidor las filas de quien consulta:
+          // no devuelve el número de empleado de los demás.
+          const isSelf = p.esPropia === true;
 
           return `
             <tr class="${isSelf ? "row-self" : ""}">
